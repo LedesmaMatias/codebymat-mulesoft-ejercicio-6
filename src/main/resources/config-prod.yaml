@@ -1,0 +1,4 @@
+# config-prod.yaml
+app:
+  titulo: "Curso Mulesoft"
+  saludo: "Hola desde PROD"

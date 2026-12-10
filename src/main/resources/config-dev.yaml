@@ -1,0 +1,4 @@
+# config-dev.yaml
+app:
+  titulo: "Curso Mulesoft (DEV)"
+  saludo: "Hola desde DEV"

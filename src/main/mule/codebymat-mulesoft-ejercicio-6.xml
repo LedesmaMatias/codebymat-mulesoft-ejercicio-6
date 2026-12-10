@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<mule xmlns="http://www.mulesoft.org/schema/mule/core" xmlns:doc="http://www.mulesoft.org/schema/mule/documentation"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.mulesoft.org/schema/mule/core http://www.mulesoft.org/schema/mule/core/current/mule.xsd">
+	<flow name="codebymat-mulesoft-ejercicio-6Flow" doc:id="ace986b4-0cfb-430c-9055-122404bcad96" >
+		<scheduler doc:name="Scheduler" doc:id="d17d5c64-01ac-4de1-90c5-0f074240442e" >
+			<scheduling-strategy >
+				<fixed-frequency frequency="9999" timeUnit="DAYS"/>
+			</scheduling-strategy>
+		</scheduler>
+		<logger level="INFO" doc:name="titulo" doc:id="72778bd0-233b-488a-8710-e43b15925b5a" message="${app.titulo}"/>
+		<logger level="INFO" doc:name="saludo" doc:id="143773b1-0c0b-4a5f-a011-c409f509b2f2" message="#[p('app.saludo')]"/>
+	</flow>
+</mule>
